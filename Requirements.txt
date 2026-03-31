@@ -1,0 +1,12 @@
+pyttsx3
+groq
+os
+subprocess
+requests
+datetime
+psutil
+cv2
+mediapipe
+pyautogui
+json
+streamlit
